@@ -1,4 +1,4 @@
 interface:
   display_name: "从意图到设计到代码"
-  short_description: "按原始提示词追查问题、设计方案、实施复查，并联动目标持续推进"
+  short_description: "主对话按原始提示词调度子智能体，逐阶段验收设计、代码方案与实施成果"
   default_prompt: "$intent-to-design-to-code\n现在用户取消上传后，后台还在继续处理。帮我看看。"
