@@ -1,4 +1,4 @@
-name: Validate original prompts
+name: Validate prompts and package
 
 on:
   push:
@@ -15,5 +15,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Verify original prompts
+      - name: Verify original prompts and package references
         run: python -m unittest discover -s tests -v
